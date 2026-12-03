@@ -153,8 +153,8 @@ export default function Hero() {
                 gap-4">
 
                 <p className="text-white text-xs">
-  Image path: {import.meta.env.BASE_URL}profile.webp
-</p>
+
+                </p>
                 <img
                 src={`${import.meta.env.BASE_URL}profile.webp`}
                 alt="Keneesha Perera"
