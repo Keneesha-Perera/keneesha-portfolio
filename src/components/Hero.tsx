@@ -153,7 +153,7 @@ export default function Hero() {
                 gap-4">
 
                 <img
-                src="/profile.webp"
+                src={`${import.meta.env.BASE_URL}profile.webp`}
                 alt="Keneesha Perera"
                 className="h-36 w-36 md:h-44 md:w-44 rounded-full object-cover object-center border-4 border-white/20 shadow-xl"
                 />
