@@ -152,6 +152,9 @@ export default function Hero() {
                 flex flex-col items-center justify-center
                 gap-4">
 
+                <p className="text-white text-xs">
+  Image path: {import.meta.env.BASE_URL}profile.webp
+</p>
                 <img
                 src={`${import.meta.env.BASE_URL}profile.webp`}
                 alt="Keneesha Perera"
